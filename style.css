@@ -994,6 +994,26 @@ body {
   margin-bottom: 6px;
 }
 
+.hero-version-notice {
+  display: block;
+  margin-top: 14px;
+  color: #fbbf24;
+  font-weight: 500;
+}
+
+.hero-contact-link {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid rgba(251, 191, 36, 0.7);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.hero-contact-link:hover {
+  color: #fde68a;
+  border-bottom-color: #fde68a;
+}
+
 .hero-test-link {
   color: #3b82f6;
   font-weight: 800;
